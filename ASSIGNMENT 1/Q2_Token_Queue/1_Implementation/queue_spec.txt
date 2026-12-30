@@ -1,0 +1,8 @@
+QUEUE ADT (tokens served in order of arrival)
+Create()     Pre: none                 Post: an empty queue of size 0
+Enqueue(q,x) Pre: q is not full        Post: x is at the rear, size + 1
+Dequeue(q)   Pre: q is not empty       Post: front item removed and returned, size - 1
+Front(q)     Pre: q is not empty       Post: front item returned, q unchanged
+IsEmpty(q)   Pre: q created            Post: true if size is 0
+IsFull(q)    Pre: q created            Post: true if no more items can be added
+Size(q)      Pre: q created            Post: number of items returned

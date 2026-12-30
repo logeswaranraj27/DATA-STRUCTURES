@@ -1,0 +1,12 @@
+101 Arun B 2 30
+102 Bala L 1 60
+103 Charan D 2 50
+101 Arun L 1 60
+104 Divya B 1 30
+102 Bala D 2 50
+105 Esha L 2 60
+103 Charan B 1 30
+104 Divya D 1 50
+105 Esha B 3 30
+106 Farhan L x 60
+101 Arun D 1 50
